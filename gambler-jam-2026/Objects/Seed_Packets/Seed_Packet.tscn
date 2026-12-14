@@ -1,0 +1,63 @@
+[gd_scene load_steps=7 format=3 uid="uid://cu5tyg5yxb8hb"]
+
+[ext_resource type="Script" uid="uid://c4mfcxdocu4ke" path="res://Objects/Seed_Packets/seed_packet.gd" id="1_n0kf5"]
+[ext_resource type="Texture2D" uid="uid://d0fgwp6jgiaxr" path="res://Objects/Seed_Packets/Seed_Packet.png" id="2_ipc70"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oe0b4"]
+size = Vector2(12, 16)
+
+[sub_resource type="Animation" id="Animation_n0kf5"]
+resource_name = "float"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SeedPacket:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(5, 1),
+"update": 0,
+"values": [Vector2(0, -1), Vector2(0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ipc70"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SeedPacket:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ipc70"]
+_data = {
+&"RESET": SubResource("Animation_ipc70"),
+&"float": SubResource("Animation_n0kf5")
+}
+
+[node name="Seed_Packet" type="Area2D"]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_n0kf5")
+
+[node name="SeedPacket" type="Sprite2D" parent="."]
+texture = ExtResource("2_ipc70")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_oe0b4")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ipc70")
+}
+autoplay = "float"
+
+[connection signal="body_entered" from="." to="." method="Touched_Player"]

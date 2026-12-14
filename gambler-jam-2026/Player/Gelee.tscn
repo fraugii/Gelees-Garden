@@ -1,0 +1,193 @@
+[gd_scene load_steps=20 format=3 uid="uid://8q22thcuo7gn"]
+
+[ext_resource type="Texture2D" uid="uid://wy5e7arltti6" path="res://Player/Player_Sheet.png" id="1_mssho"]
+[ext_resource type="Script" uid="uid://crbc65mgjb0uk" path="res://Player/gelee.gd" id="1_viur2"]
+[ext_resource type="Script" uid="uid://dhtb5shuqwjwy" path="res://Player/Gelee_Sprite.gd" id="3_scd5t"]
+[ext_resource type="AudioStream" uid="uid://dv1sr13oi4itm" path="res://Track1.wav" id="4_d78qu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scd5t"]
+atlas = ExtResource("1_mssho")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fjmi3"]
+atlas = ExtResource("1_mssho")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_viur2"]
+atlas = ExtResource("1_mssho")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bql8w"]
+atlas = ExtResource("1_mssho")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l1jmb"]
+atlas = ExtResource("1_mssho")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ts4ne"]
+atlas = ExtResource("1_mssho")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ocoxr"]
+atlas = ExtResource("1_mssho")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d78qu"]
+atlas = ExtResource("1_mssho")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_64hjg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_scd5t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fjmi3")
+}],
+"loop": true,
+"name": &"Climb",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_viur2")
+}],
+"loop": true,
+"name": &"Falling",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bql8w")
+}],
+"loop": true,
+"name": &"Happy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l1jmb")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ts4ne")
+}],
+"loop": true,
+"name": &"Move_Left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ocoxr")
+}],
+"loop": true,
+"name": &"Move_Right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d78qu")
+}],
+"loop": true,
+"name": &"Squish",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_viur2"]
+size = Vector2(12, 13)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_scd5t"]
+size = Vector2(12, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bql8w"]
+size = Vector2(14, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d78qu"]
+size = Vector2(0.5, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0kbvc"]
+size = Vector2(0.5, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tknbr"]
+size = Vector2(14, 13)
+
+[node name="Gelee" type="CharacterBody2D"]
+collision_layer = 857
+floor_constant_speed = true
+floor_max_angle = 0.0
+safe_margin = 1.0
+script = ExtResource("1_viur2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_64hjg")
+animation = &"Squish"
+script = ExtResource("3_scd5t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_viur2")
+
+[node name="Grounded" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Grounded"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_scd5t")
+one_way_collision_margin = 128.0
+debug_color = Color(8.1822276e-07, 0.63209236, 0.45862073, 0.41960785)
+
+[node name="Vine_Detection" type="Area2D" parent="."]
+visible = false
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vine_Detection"]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_bql8w")
+debug_color = Color(0.96168846, 1.540184e-06, 0.51167804, 0.41960785)
+
+[node name="Left_Corner_Push" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Left_Corner_Push"]
+position = Vector2(-6.75, 8.25)
+shape = SubResource("RectangleShape2D_d78qu")
+disabled = true
+
+[node name="Right_Corner_Push" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Right_Corner_Push"]
+position = Vector2(6.75, 8.25)
+shape = SubResource("RectangleShape2D_0kbvc")
+disabled = true
+
+[node name="Water_Detection" type="Area2D" parent="."]
+visible = false
+collision_layer = 0
+collision_mask = 128
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Water_Detection"]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_tknbr")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_d78qu")
+volume_db = -5.0
+
+[connection signal="body_entered" from="Grounded" to="." method="Touched_Ground"]
+[connection signal="body_exited" from="Grounded" to="." method="Left_Ground"]
+[connection signal="body_entered" from="Vine_Detection" to="." method="Vine_Detected"]
+[connection signal="body_exited" from="Vine_Detection" to="." method="Left_Vine"]
+[connection signal="body_entered" from="Water_Detection" to="." method="Water_Touching"]
+[connection signal="body_exited" from="Water_Detection" to="." method="Left_Water"]
+[connection signal="finished" from="AudioStreamPlayer" to="." method="music_Finished"]

@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://be60mp86emwo8"]
+
+[ext_resource type="Texture2D" uid="uid://drepmami3i3bg" path="res://Objects/Vine/Flowers-Sheet.png" id="1_bxsr5"]
+[ext_resource type="Script" uid="uid://1lwi3fauw4t0" path="res://Objects/Vine/vine.gd" id="1_rovuq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bnjuj"]
+atlas = ExtResource("1_bxsr5")
+region = Rect2(48, 0, 16, 16)
+
+[node name="Vine" type="StaticBody2D"]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_rovuq")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("AtlasTexture_bnjuj")

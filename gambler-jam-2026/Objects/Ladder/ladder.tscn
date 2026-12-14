@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bydj7478duus1"]
+
+[ext_resource type="Script" uid="uid://d3kq2a4y1gyyf" path="res://Objects/Ladder/ladder.gd" id="1_ak765"]
+[ext_resource type="Texture2D" uid="uid://dulmr5x4l46ta" path="res://Objects/Ladder/Ladder.png" id="2_rqxlf"]
+
+[node name="Ladder" type="StaticBody2D"]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_ak765")
+
+[node name="Ladder" type="Sprite2D" parent="."]
+texture = ExtResource("2_rqxlf")

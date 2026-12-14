@@ -1,0 +1,1833 @@
+<REAPER_PROJECT 0.1 "7.42/macOS-arm64" 1797115952
+  <NOTES 0 2
+  >
+  RIPPLE 0 0
+  GROUPOVERRIDE 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 3
+  POOLEDENVATTACH 0
+  MIXERUIFLAGS 11 48
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 0
+  GRID 3199 8 1 8 1 0 0 0
+  TIMEMODE 1 5 -1 30 0 0 -1
+  VIDEO_CONFIG 0 0 65792
+  PANMODE 3
+  PANLAWFLAGS 3
+  CURSOR 3.0264922915017
+  ZOOM 17.57279700165457 0 0
+  VZOOMEX 6 0
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  LOOP 0
+  LOOPGRAN 0 4
+  RECORD_PATH "Media" ""
+  <RECORD_CFG
+    ZXZhdxgAAQ==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE ""
+  RENDER_PATTERN ""
+  RENDER_FMT 0 2 0
+  RENDER_1X 0
+  RENDER_RANGE 1 0 0 0 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 1
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 44100 0 0
+  <RENDER_CFG
+    ZXZhdxgAAQ==
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 1760 880 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 5.51882049029316 0
+  SELECTION2 5.51882049029316 0
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 1 0 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_SEL 0
+  <MASTERPLAYSPEEDENV
+    EGUID {84685696-5429-3344-A7A4-F2809662263C}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {166AB333-FC5D-0645-808D-2E7C83F2065F}
+    ACT 0 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  MARKER 1 5.51882049029316 partb-start 0 0 1 B {030303DF-5C0C-C642-B3A2-4E45228CD26F} 0
+  MARKER 3 55.31843921686487 Tuba-Interlude 8 0 1 B {BDAC8555-8754-1647-9EF3-AEEDC6969211} 0
+  MARKER 2 64 Shakuhachi 0 0 1 B {FC751C9E-F761-D648-848B-4618A601AD54} 0
+  <PROJBAY
+  >
+  <TRACK {CB5E8817-5017-FB4B-BAAE-204382FFAC60}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 1 4096 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    <RECCFG 0
+      ZXZhdxgAAQ==
+    >
+    FX 1
+    TRACKID {CB5E8817-5017-FB4B-BAAE-204382FFAC60}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 32 567 757 324
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <AU "AUi: DLSMusicDevice (Apple)" "Apple: DLSMusicDevice" "" 1635085685 1684828960 1634758764
+        6QMAAAAAAAAAAAAAAgAAAAEAAAAAAAAAAgAAAAAAAACCBgAAPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHBsaXN0IFBVQkxJ
+        QyAiLS8vQXBwbGUvL0RURCBQTElTVCAxLjAvL0VOIiAiaHR0cDovL3d3dy5hcHBsZS5jb20vRFREcy9Qcm9wZXJ0eUxpc3QtMS4wLmR0ZCI+CjxwbGlzdCB2ZXJzaW9u
+        PSIxLjAiPgo8ZGljdD4KCTxrZXk+QmFuazwva2V5PgoJPGRhdGE+CglBQUFBQUFHb0FBSUFBQXhOWVdOcGJuUnZjMmdnU0VRQUFBQUFBQUFBQUFBQUFBQUFBQURtaHJV
+        SVFrUUFBZi8vLy84UwoJWjNOZmFXNXpkSEoxYldWdWRITXVaR3h6QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUEKCUFBQUFBQUFBQUFB
+        QUFBQUEvLy8vLythR3RRZ0FBQUFBQUFBQUFQLy8vLzhBQUFvZ1kzVUFBQUFBQUFBQUFBQUFBQUFBCglDVkpsYzI5MWNtTmxjd0FBQWdCVkx6cFRlWE4wWlcwNlRHbGlj
+        bUZ5ZVRwRGIyMXdiMjVsYm5Sek9rTnZjbVZCZFdScAoJYnk1amIyMXdiMjVsYm5RNlEyOXVkR1Z1ZEhNNlVtVnpiM1Z5WTJWek9tZHpYMmx1YzNSeWRXMWxiblJ6TG1S
+        c2N3QUEKCURnQW1BQklBWndCekFGOEFhUUJ1QUhNQWRBQnlBSFVBYlFCbEFHNEFkQUJ6QUM0QVpBQnNBSE1BRHdBYUFBd0FUUUJoCglBR01BYVFCdUFIUUFid0J6QUdn
+        QUlBQklBRVFBRWdCVFUzbHpkR1Z0TDB4cFluSmhjbmt2UTI5dGNHOXVaVzUwY3k5RAoJYjNKbFFYVmthVzh1WTI5dGNHOXVaVzUwTDBOdmJuUmxiblJ6TDFKbGMyOTFj
+        bU5sY3k5bmMxOXBibk4wY25WdFpXNTAKCWN5NWtiSE1BQUJNQUFTOEEvLzhBQUE9PQoJPC9kYXRhPgoJPGtleT5jcHUtbG9hZDwva2V5PgoJPHJlYWw+MC4wPC9yZWFs
+        PgoJPGtleT5kYXRhPC9rZXk+Cgk8ZGF0YT4KCUFBQUFBQUFBQUFBQUFBQURBQUFBQUFBQUFBQUFBQUFCQUFBQUFBQUFBQUxDOEFBQQoJPC9kYXRhPgoJPGtleT5kaXNr
+        LXN0cmVhbWluZzwva2V5PgoJPGludGVnZXI+MDwvaW50ZWdlcj4KCTxrZXk+ZWxlbWVudC1uYW1lPC9rZXk+Cgk8ZGljdD4KCQk8a2V5PjI8L2tleT4KCQk8ZGljdD4K
+        CQkJPGtleT4wPC9rZXk+CgkJCTxzdHJpbmc+c3RlcmVvIG1peDwvc3RyaW5nPgoJCQk8a2V5PjE8L2tleT4KCQkJPHN0cmluZz51bnVzZWQ8L3N0cmluZz4KCQk8L2Rp
+        Y3Q+Cgk8L2RpY3Q+Cgk8a2V5PmZpbGUtcmVmZXJlbmNlczwva2V5PgoJPGRpY3Q+CgkJPGtleT5zYi1maWxlLXJlZjwva2V5PgoJCTxzdHJpbmc+L1N5c3RlbS9MaWJy
+        YXJ5L0NvbXBvbmVudHMvQ29yZUF1ZGlvLmNvbXBvbmVudC9Db250ZW50cy9SZXNvdXJjZXMvZ3NfaW5zdHJ1bWVudHMuZGxzPC9zdHJpbmc+Cgk8L2RpY3Q+Cgk8a2V5
+        Pm1hbnVmYWN0dXJlcjwva2V5PgoJPGludGVnZXI+MTYzNDc1ODc2NDwvaW50ZWdlcj4KCTxrZXk+bmFtZTwva2V5PgoJPHN0cmluZz5VbnRpdGxlZDwvc3RyaW5nPgoJ
+        PGtleT5yZW5kZXItcXVhbGl0eTwva2V5PgoJPGludGVnZXI+MTI3PC9pbnRlZ2VyPgoJPGtleT5zdWJ0eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjg0ODI4OTYwPC9pbnRl
+        Z2VyPgoJPGtleT50eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjM1MDg1Njg1PC9pbnRlZ2VyPgoJPGtleT51c2UtaW50ZXJuYWwtcmV2ZXJiPC9rZXk+Cgk8aW50ZWdlcj4x
+        PC9pbnRlZ2VyPgoJPGtleT52ZXJzaW9uPC9rZXk+Cgk8aW50ZWdlcj4wPC9pbnRlZ2VyPgo8L2RpY3Q+CjwvcGxpc3Q+CgEAAAAAAAAAAAA=
+      >
+      FLOATPOS 0 0 0 0
+      FXID {E63B0571-4F52-2242-A097-AB2268C15411}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 55.31822916666667
+      SNAPOFFS 0
+      LENGTH 8.68177083333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1F343B69-7D1B-8449-85B2-E1B022DDF83A}
+      IID 50
+      NAME 01-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {029D3F79-0C85-674A-9C94-B9909B14D241}
+      RECPASS 40
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {5453B26D-C395-2D41-9686-8D305C0262C1}
+        E 453 90 37 3d
+        E 233 90 37 00
+        E 322 90 37 3f
+        E 250 90 37 00
+        E 253 90 37 30
+        E 369 90 37 00
+        E 248 90 34 3a
+        E 1334 90 34 00
+        E 236 90 37 39
+        E 355 90 37 00
+        E 258 90 37 30
+        E 220 90 37 00
+        E 250 90 37 2b
+        E 401 90 37 00
+        E 192 90 35 35
+        E 1183 90 35 00
+        E 323 90 37 38
+        E 297 90 37 00
+        E 265 90 37 23
+        E 211 90 37 00
+        E 285 90 37 35
+        E 274 90 37 00
+        E 486 90 39 38
+        E 1202 90 39 00
+        E 366 90 37 35
+        E 196 90 37 00
+        E 398 90 37 38
+        E 184 90 37 00
+        E 232 90 37 2b
+        E 298 90 37 00
+        E 351 90 3b 3e
+        E 1148 90 37 3b
+        E 167 90 3b 00
+        E 496 90 3c 3e
+        E 2550 90 3c 00
+        E 5 90 37 00
+        E 9753 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {0D049F89-92ED-784F-B4F4-4068488F1CD4}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 165
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+  >
+  <TRACK {B4DAA94D-D17C-1943-A7BB-8E06C57E26B5}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 4096 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 -1 1 0.25 100 0 0 100
+    NCHAN 2
+    <RECCFG 0
+      ZXZhdxgAAQ==
+    >
+    FX 1
+    TRACKID {B4DAA94D-D17C-1943-A7BB-8E06C57E26B5}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 32 567 757 324
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <AU "AUi: DLSMusicDevice (Apple)" "Apple: DLSMusicDevice" "" 1635085685 1684828960 1634758764
+        6QMAAAAAAAAAAAAAAgAAAAEAAAAAAAAAAgAAAAAAAACCBgAAPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHBsaXN0IFBVQkxJ
+        QyAiLS8vQXBwbGUvL0RURCBQTElTVCAxLjAvL0VOIiAiaHR0cDovL3d3dy5hcHBsZS5jb20vRFREcy9Qcm9wZXJ0eUxpc3QtMS4wLmR0ZCI+CjxwbGlzdCB2ZXJzaW9u
+        PSIxLjAiPgo8ZGljdD4KCTxrZXk+QmFuazwva2V5PgoJPGRhdGE+CglBQUFBQUFHb0FBSUFBQXhOWVdOcGJuUnZjMmdnU0VRQUFBQUFBQUFBQUFBQUFBQUFBQURtaHJV
+        SVFrUUFBZi8vLy84UwoJWjNOZmFXNXpkSEoxYldWdWRITXVaR3h6QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUEKCUFBQUFBQUFBQUFB
+        QUFBQUEvLy8vLythR3RRZ0FBQUFBQUFBQUFQLy8vLzhBQUFvZ1kzVUFBQUFBQUFBQUFBQUFBQUFBCglDVkpsYzI5MWNtTmxjd0FBQWdCVkx6cFRlWE4wWlcwNlRHbGlj
+        bUZ5ZVRwRGIyMXdiMjVsYm5Sek9rTnZjbVZCZFdScAoJYnk1amIyMXdiMjVsYm5RNlEyOXVkR1Z1ZEhNNlVtVnpiM1Z5WTJWek9tZHpYMmx1YzNSeWRXMWxiblJ6TG1S
+        c2N3QUEKCURnQW1BQklBWndCekFGOEFhUUJ1QUhNQWRBQnlBSFVBYlFCbEFHNEFkQUJ6QUM0QVpBQnNBSE1BRHdBYUFBd0FUUUJoCglBR01BYVFCdUFIUUFid0J6QUdn
+        QUlBQklBRVFBRWdCVFUzbHpkR1Z0TDB4cFluSmhjbmt2UTI5dGNHOXVaVzUwY3k5RAoJYjNKbFFYVmthVzh1WTI5dGNHOXVaVzUwTDBOdmJuUmxiblJ6TDFKbGMyOTFj
+        bU5sY3k5bmMxOXBibk4wY25WdFpXNTAKCWN5NWtiSE1BQUJNQUFTOEEvLzhBQUE9PQoJPC9kYXRhPgoJPGtleT5jcHUtbG9hZDwva2V5PgoJPHJlYWw+MC4wPC9yZWFs
+        PgoJPGtleT5kYXRhPC9rZXk+Cgk8ZGF0YT4KCUFBQUFBQUFBQUFBQUFBQURBQUFBQUFBQUFBQUFBQUFCQUFBQUFBQUFBQUxDVURpbQoJPC9kYXRhPgoJPGtleT5kaXNr
+        LXN0cmVhbWluZzwva2V5PgoJPGludGVnZXI+MDwvaW50ZWdlcj4KCTxrZXk+ZWxlbWVudC1uYW1lPC9rZXk+Cgk8ZGljdD4KCQk8a2V5PjI8L2tleT4KCQk8ZGljdD4K
+        CQkJPGtleT4wPC9rZXk+CgkJCTxzdHJpbmc+c3RlcmVvIG1peDwvc3RyaW5nPgoJCQk8a2V5PjE8L2tleT4KCQkJPHN0cmluZz51bnVzZWQ8L3N0cmluZz4KCQk8L2Rp
+        Y3Q+Cgk8L2RpY3Q+Cgk8a2V5PmZpbGUtcmVmZXJlbmNlczwva2V5PgoJPGRpY3Q+CgkJPGtleT5zYi1maWxlLXJlZjwva2V5PgoJCTxzdHJpbmc+L1N5c3RlbS9MaWJy
+        YXJ5L0NvbXBvbmVudHMvQ29yZUF1ZGlvLmNvbXBvbmVudC9Db250ZW50cy9SZXNvdXJjZXMvZ3NfaW5zdHJ1bWVudHMuZGxzPC9zdHJpbmc+Cgk8L2RpY3Q+Cgk8a2V5
+        Pm1hbnVmYWN0dXJlcjwva2V5PgoJPGludGVnZXI+MTYzNDc1ODc2NDwvaW50ZWdlcj4KCTxrZXk+bmFtZTwva2V5PgoJPHN0cmluZz5VbnRpdGxlZDwvc3RyaW5nPgoJ
+        PGtleT5yZW5kZXItcXVhbGl0eTwva2V5PgoJPGludGVnZXI+MTI3PC9pbnRlZ2VyPgoJPGtleT5zdWJ0eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjg0ODI4OTYwPC9pbnRl
+        Z2VyPgoJPGtleT50eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjM1MDg1Njg1PC9pbnRlZ2VyPgoJPGtleT51c2UtaW50ZXJuYWwtcmV2ZXJiPC9rZXk+Cgk8aW50ZWdlcj4x
+        PC9pbnRlZ2VyPgoJPGtleT52ZXJzaW9uPC9rZXk+Cgk8aW50ZWdlcj4wPC9pbnRlZ2VyPgo8L2RpY3Q+CjwvcGxpc3Q+CgEAAAAAAAAAAAA=
+      >
+      FLOATPOS 0 0 0 0
+      FXID {AD49BB5C-EF36-A642-8EA4-58D3702BACAE}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 5.51875
+      SNAPOFFS 0
+      LENGTH 49.73125
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1A23A475-F360-304E-AA52-63C159D7A23C}
+      IID 41
+      NAME 02-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B78069BA-6840-FB4F-B612-D9D91CCAC14E}
+      RECPASS 34
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {5DE8112C-1CA6-5D4B-9DB7-4B4E98E39F0C}
+        e 444 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 1782 90 4d 46
+        e 1309 90 3e 00
+        e 27 90 3b 00
+        e 0 90 4d 00
+        e 507 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 89 90 4e 46
+        e 407 90 4e 00
+        e 224 90 4f 46
+        e 336 90 4f 00
+        e 244 90 51 46
+        e 307 90 51 00
+        e 259 90 51 46
+        e 1225 90 3e 00
+        e 27 90 3b 00
+        e 4 90 51 00
+        e 449 90 3c 46
+        e 0 90 40 46
+        e 478 90 4f 46
+        e 0 90 4c 46
+        e 240 90 4f 00
+        e 0 90 4c 00
+        e 360 90 4f 46
+        e 0 90 4c 46
+        e 360 90 4f 00
+        e 0 90 4c 00
+        e 242 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 478 90 4f 46
+        e 0 90 4c 46
+        e 240 90 4f 00
+        e 0 90 4c 00
+        e 360 90 4f 46
+        e 0 90 4c 46
+        e 360 90 4f 00
+        e 0 90 4c 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 53 46
+        e 0 90 4f 46
+        e 240 90 53 00
+        e 0 90 4f 00
+        e 360 90 53 46
+        e 0 90 4f 46
+        e 360 90 53 00
+        e 0 90 4f 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 53 46
+        e 0 90 4f 46
+        e 242 90 53 00
+        e 0 90 4f 00
+        e 358 90 53 46
+        e 0 90 4f 46
+        e 362 90 53 00
+        e 0 90 4f 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 51 46
+        e 0 90 4d 46
+        e 240 90 51 00
+        e 0 90 4d 00
+        e 360 90 51 46
+        e 0 90 4d 46
+        e 360 90 51 00
+        e 0 90 4d 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 51 46
+        e 0 90 4d 46
+        e 242 90 51 00
+        e 0 90 4d 00
+        e 358 90 51 46
+        e 0 90 4d 46
+        e 362 90 51 00
+        e 0 90 4d 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 4f 46
+        e 0 90 4c 46
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 1678 90 4c 00
+        e 0 90 43 46
+        e 16 90 4f 00
+        e 1424 90 3b 00
+        e 0 90 3e 00
+        e 0 90 43 00
+        e 240 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 1782 90 4d 46
+        e 1309 90 3e 00
+        e 27 90 3b 00
+        e 0 90 4d 00
+        e 240 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 89 90 4e 46
+        e 407 90 4e 00
+        e 224 90 4f 46
+        e 336 90 4f 00
+        e 244 90 51 46
+        e 307 90 51 00
+        e 259 90 51 46
+        e 1225 90 3e 00
+        e 27 90 3b 00
+        e 4 90 51 00
+        e 236 90 3c 46
+        e 0 90 40 46
+        e 478 90 4f 46
+        e 0 90 4c 46
+        e 240 90 4f 00
+        e 0 90 4c 00
+        e 360 90 4f 46
+        e 0 90 4c 46
+        e 360 90 4f 00
+        e 0 90 4c 00
+        e 242 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 478 90 4f 46
+        e 0 90 4c 46
+        e 240 90 4f 00
+        e 0 90 4c 00
+        e 360 90 4f 46
+        e 0 90 4c 46
+        e 360 90 4f 00
+        e 0 90 4c 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 53 46
+        e 0 90 4f 46
+        e 240 90 53 00
+        e 0 90 4f 00
+        e 360 90 53 46
+        e 0 90 4f 46
+        e 360 90 53 00
+        e 0 90 4f 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 53 46
+        e 0 90 4f 46
+        e 242 90 53 00
+        e 0 90 4f 00
+        e 358 90 53 46
+        e 0 90 4f 46
+        e 362 90 53 00
+        e 0 90 4f 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 51 46
+        e 0 90 4d 46
+        e 240 90 51 00
+        e 0 90 4d 00
+        e 360 90 51 46
+        e 0 90 4d 46
+        e 360 90 51 00
+        e 0 90 4d 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 51 46
+        e 0 90 4d 46
+        e 242 90 51 00
+        e 0 90 4d 00
+        e 358 90 51 46
+        e 0 90 4d 46
+        e 362 90 51 00
+        e 0 90 4d 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 4f 46
+        e 0 90 4c 46
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 1678 90 4c 00
+        e 0 90 53 46
+        e 16 90 4f 00
+        e 1424 90 3b 00
+        e 0 90 3e 00
+        e 0 90 53 00
+        e 240 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 39 46
+        e 0 90 3d 46
+        e 52 90 4c 46
+        e 670 90 4c 00
+        e 0 90 4b 46
+        e 600 90 4b 00
+        e 9 90 49 46
+        e 591 90 39 46
+        e 0 90 3d 46
+        e 0 90 4c 46
+        e 29 90 49 00
+        e 211 90 39 00
+        e 0 90 3d 00
+        e 1200 90 4c 00
+        e 431 90 4c 46
+        e 18 90 3c 46
+        e 6 90 40 46
+        e 25 90 39 00
+        e 0 90 3d 00
+        e 621 90 4c 00
+        e 0 90 4b 46
+        e 600 90 4b 00
+        e 9 90 49 46
+        e 591 90 4f 46
+        e 29 90 49 00
+        e 1291 90 4c 46
+        e 480 90 4f 00
+        e 0 80 4c 00
+        e 120 90 48 46
+        e 1920 80 48 00
+        e 1095 90 40 00
+        e 84 90 3c 00
+        E 16678 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {C6C6F684-91A0-574C-9EE0-FA2C6A249688}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 130
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        VELLANE -1 143 0 0 1
+        CFGEDITVIEW 61005.962735 0.022625 30 12 0 3 43 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 0
+        CFGEDIT 1 1 0 1 0 0 1 1 1 1 1 0.125 0 0 1470 923 0 0 0 0 0.25 0 0 1 0 0.5 0 0 1 64
+      >
+    >
+  >
+  <TRACK {2C1F8913-1FA2-0B41-9F7F-353559B948CB}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 4096 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {2C1F8913-1FA2-0B41-9F7F-353559B948CB}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 32 567 757 324
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <AU "AUi: DLSMusicDevice (Apple)" "Apple: DLSMusicDevice" "" 1635085685 1684828960 1634758764
+        6QMAAAAAAAAAAAAAAgAAAAEAAAAAAAAAAgAAAAAAAACCBgAAPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHBsaXN0IFBVQkxJ
+        QyAiLS8vQXBwbGUvL0RURCBQTElTVCAxLjAvL0VOIiAiaHR0cDovL3d3dy5hcHBsZS5jb20vRFREcy9Qcm9wZXJ0eUxpc3QtMS4wLmR0ZCI+CjxwbGlzdCB2ZXJzaW9u
+        PSIxLjAiPgo8ZGljdD4KCTxrZXk+QmFuazwva2V5PgoJPGRhdGE+CglBQUFBQUFHb0FBSUFBQXhOWVdOcGJuUnZjMmdnU0VRQUFBQUFBQUFBQUFBQUFBQUFBQURtaHJV
+        SVFrUUFBZi8vLy84UwoJWjNOZmFXNXpkSEoxYldWdWRITXVaR3h6QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUEKCUFBQUFBQUFBQUFB
+        QUFBQUEvLy8vLythR3RRZ0FBQUFBQUFBQUFQLy8vLzhBQUFvZ1kzVUFBQUFBQUFBQUFBQUFBQUFBCglDVkpsYzI5MWNtTmxjd0FBQWdCVkx6cFRlWE4wWlcwNlRHbGlj
+        bUZ5ZVRwRGIyMXdiMjVsYm5Sek9rTnZjbVZCZFdScAoJYnk1amIyMXdiMjVsYm5RNlEyOXVkR1Z1ZEhNNlVtVnpiM1Z5WTJWek9tZHpYMmx1YzNSeWRXMWxiblJ6TG1S
+        c2N3QUEKCURnQW1BQklBWndCekFGOEFhUUJ1QUhNQWRBQnlBSFVBYlFCbEFHNEFkQUJ6QUM0QVpBQnNBSE1BRHdBYUFBd0FUUUJoCglBR01BYVFCdUFIUUFid0J6QUdn
+        QUlBQklBRVFBRWdCVFUzbHpkR1Z0TDB4cFluSmhjbmt2UTI5dGNHOXVaVzUwY3k5RAoJYjNKbFFYVmthVzh1WTI5dGNHOXVaVzUwTDBOdmJuUmxiblJ6TDFKbGMyOTFj
+        bU5sY3k5bmMxOXBibk4wY25WdFpXNTAKCWN5NWtiSE1BQUJNQUFTOEEvLzhBQUE9PQoJPC9kYXRhPgoJPGtleT5jcHUtbG9hZDwva2V5PgoJPHJlYWw+MC4wPC9yZWFs
+        PgoJPGtleT5kYXRhPC9rZXk+Cgk8ZGF0YT4KCUFBQUFBQUFBQUFBQUFBQURBQUFBQUFBQUFBQUFBQUFCQUFBQUFBQUFBQUlBQUFBQQoJPC9kYXRhPgoJPGtleT5kaXNr
+        LXN0cmVhbWluZzwva2V5PgoJPGludGVnZXI+MDwvaW50ZWdlcj4KCTxrZXk+ZWxlbWVudC1uYW1lPC9rZXk+Cgk8ZGljdD4KCQk8a2V5PjI8L2tleT4KCQk8ZGljdD4K
+        CQkJPGtleT4wPC9rZXk+CgkJCTxzdHJpbmc+c3RlcmVvIG1peDwvc3RyaW5nPgoJCQk8a2V5PjE8L2tleT4KCQkJPHN0cmluZz51bnVzZWQ8L3N0cmluZz4KCQk8L2Rp
+        Y3Q+Cgk8L2RpY3Q+Cgk8a2V5PmZpbGUtcmVmZXJlbmNlczwva2V5PgoJPGRpY3Q+CgkJPGtleT5zYi1maWxlLXJlZjwva2V5PgoJCTxzdHJpbmc+L1N5c3RlbS9MaWJy
+        YXJ5L0NvbXBvbmVudHMvQ29yZUF1ZGlvLmNvbXBvbmVudC9Db250ZW50cy9SZXNvdXJjZXMvZ3NfaW5zdHJ1bWVudHMuZGxzPC9zdHJpbmc+Cgk8L2RpY3Q+Cgk8a2V5
+        Pm1hbnVmYWN0dXJlcjwva2V5PgoJPGludGVnZXI+MTYzNDc1ODc2NDwvaW50ZWdlcj4KCTxrZXk+bmFtZTwva2V5PgoJPHN0cmluZz5VbnRpdGxlZDwvc3RyaW5nPgoJ
+        PGtleT5yZW5kZXItcXVhbGl0eTwva2V5PgoJPGludGVnZXI+MTI3PC9pbnRlZ2VyPgoJPGtleT5zdWJ0eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjg0ODI4OTYwPC9pbnRl
+        Z2VyPgoJPGtleT50eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjM1MDg1Njg1PC9pbnRlZ2VyPgoJPGtleT51c2UtaW50ZXJuYWwtcmV2ZXJiPC9rZXk+Cgk8aW50ZWdlcj4x
+        PC9pbnRlZ2VyPgoJPGtleT52ZXJzaW9uPC9rZXk+Cgk8aW50ZWdlcj4wPC9pbnRlZ2VyPgo8L2RpY3Q+CjwvcGxpc3Q+CgEAAAAAAAAAAAA=
+      >
+      FLOATPOS 0 0 0 0
+      FXID {B5F4D90B-E76A-4446-9F9C-46D9CE993AB9}
+      WAK 0 0
+    >
+  >
+  <TRACK {7E2280E7-ED1C-2040-94D8-449B89F87408}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 4096 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {7E2280E7-ED1C-2040-94D8-449B89F87408}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 32 567 757 324
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <AU "AUi: DLSMusicDevice (Apple)" "Apple: DLSMusicDevice" "" 1635085685 1684828960 1634758764
+        6QMAAAAAAAAAAAAAAgAAAAEAAAAAAAAAAgAAAAAAAACCBgAAPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHBsaXN0IFBVQkxJ
+        QyAiLS8vQXBwbGUvL0RURCBQTElTVCAxLjAvL0VOIiAiaHR0cDovL3d3dy5hcHBsZS5jb20vRFREcy9Qcm9wZXJ0eUxpc3QtMS4wLmR0ZCI+CjxwbGlzdCB2ZXJzaW9u
+        PSIxLjAiPgo8ZGljdD4KCTxrZXk+QmFuazwva2V5PgoJPGRhdGE+CglBQUFBQUFHb0FBSUFBQXhOWVdOcGJuUnZjMmdnU0VRQUFBQUFBQUFBQUFBQUFBQUFBQURtaHJV
+        SVFrUUFBZi8vLy84UwoJWjNOZmFXNXpkSEoxYldWdWRITXVaR3h6QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUEKCUFBQUFBQUFBQUFB
+        QUFBQUEvLy8vLythR3RRZ0FBQUFBQUFBQUFQLy8vLzhBQUFvZ1kzVUFBQUFBQUFBQUFBQUFBQUFBCglDVkpsYzI5MWNtTmxjd0FBQWdCVkx6cFRlWE4wWlcwNlRHbGlj
+        bUZ5ZVRwRGIyMXdiMjVsYm5Sek9rTnZjbVZCZFdScAoJYnk1amIyMXdiMjVsYm5RNlEyOXVkR1Z1ZEhNNlVtVnpiM1Z5WTJWek9tZHpYMmx1YzNSeWRXMWxiblJ6TG1S
+        c2N3QUEKCURnQW1BQklBWndCekFGOEFhUUJ1QUhNQWRBQnlBSFVBYlFCbEFHNEFkQUJ6QUM0QVpBQnNBSE1BRHdBYUFBd0FUUUJoCglBR01BYVFCdUFIUUFid0J6QUdn
+        QUlBQklBRVFBRWdCVFUzbHpkR1Z0TDB4cFluSmhjbmt2UTI5dGNHOXVaVzUwY3k5RAoJYjNKbFFYVmthVzh1WTI5dGNHOXVaVzUwTDBOdmJuUmxiblJ6TDFKbGMyOTFj
+        bU5sY3k5bmMxOXBibk4wY25WdFpXNTAKCWN5NWtiSE1BQUJNQUFTOEEvLzhBQUE9PQoJPC9kYXRhPgoJPGtleT5jcHUtbG9hZDwva2V5PgoJPHJlYWw+MC4wPC9yZWFs
+        PgoJPGtleT5kYXRhPC9rZXk+Cgk8ZGF0YT4KCUFBQUFBQUFBQUFBQUFBQURBQUFBQUFBQUFBQUFBQUFCQUFBQUFBQUFBQUlBQUFBQQoJPC9kYXRhPgoJPGtleT5kaXNr
+        LXN0cmVhbWluZzwva2V5PgoJPGludGVnZXI+MDwvaW50ZWdlcj4KCTxrZXk+ZWxlbWVudC1uYW1lPC9rZXk+Cgk8ZGljdD4KCQk8a2V5PjI8L2tleT4KCQk8ZGljdD4K
+        CQkJPGtleT4wPC9rZXk+CgkJCTxzdHJpbmc+c3RlcmVvIG1peDwvc3RyaW5nPgoJCQk8a2V5PjE8L2tleT4KCQkJPHN0cmluZz51bnVzZWQ8L3N0cmluZz4KCQk8L2Rp
+        Y3Q+Cgk8L2RpY3Q+Cgk8a2V5PmZpbGUtcmVmZXJlbmNlczwva2V5PgoJPGRpY3Q+CgkJPGtleT5zYi1maWxlLXJlZjwva2V5PgoJCTxzdHJpbmc+L1N5c3RlbS9MaWJy
+        YXJ5L0NvbXBvbmVudHMvQ29yZUF1ZGlvLmNvbXBvbmVudC9Db250ZW50cy9SZXNvdXJjZXMvZ3NfaW5zdHJ1bWVudHMuZGxzPC9zdHJpbmc+Cgk8L2RpY3Q+Cgk8a2V5
+        Pm1hbnVmYWN0dXJlcjwva2V5PgoJPGludGVnZXI+MTYzNDc1ODc2NDwvaW50ZWdlcj4KCTxrZXk+bmFtZTwva2V5PgoJPHN0cmluZz5VbnRpdGxlZDwvc3RyaW5nPgoJ
+        PGtleT5yZW5kZXItcXVhbGl0eTwva2V5PgoJPGludGVnZXI+MTI3PC9pbnRlZ2VyPgoJPGtleT5zdWJ0eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjg0ODI4OTYwPC9pbnRl
+        Z2VyPgoJPGtleT50eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjM1MDg1Njg1PC9pbnRlZ2VyPgoJPGtleT51c2UtaW50ZXJuYWwtcmV2ZXJiPC9rZXk+Cgk8aW50ZWdlcj4x
+        PC9pbnRlZ2VyPgoJPGtleT52ZXJzaW9uPC9rZXk+Cgk8aW50ZWdlcj4wPC9pbnRlZ2VyPgo8L2RpY3Q+CjwvcGxpc3Q+CgEAAAAAAAAAAAA=
+      >
+      FLOATPOS 0 0 0 0
+      FXID {82737DE6-0D4A-CB41-BD53-EF06C9D19321}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 64
+      SNAPOFFS 0
+      LENGTH 49.56354166666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {FA9C5ACD-604E-8140-A32D-F9E5AAE51D50}
+      IID 44
+      NAME 03-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {62F96517-F0BF-B944-8C88-AA6F1F60E1B8}
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {B1B1B78C-6E7C-054F-A1EF-E18CE3744D93}
+        e 0 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 1782 90 4d 46
+        e 1309 90 3e 00
+        e 27 90 3b 00
+        e 0 90 4d 00
+        e 507 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 89 90 4e 46
+        e 407 90 4e 00
+        e 224 90 4f 46
+        e 336 90 4f 00
+        e 244 90 51 46
+        e 307 90 51 00
+        e 259 90 51 46
+        e 1225 90 3e 00
+        e 27 90 3b 00
+        e 4 90 51 00
+        e 449 90 3c 46
+        e 0 90 40 46
+        e 478 90 4f 46
+        e 0 90 4c 46
+        e 240 90 4f 00
+        e 0 90 4c 00
+        e 360 90 4f 46
+        e 0 90 4c 46
+        e 360 90 4f 00
+        e 0 90 4c 00
+        e 242 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 478 90 4f 46
+        e 0 90 4c 46
+        e 240 90 4f 00
+        e 0 90 4c 00
+        e 360 90 4f 46
+        e 0 90 4c 46
+        e 360 90 4f 00
+        e 0 90 4c 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 53 46
+        e 0 90 4f 46
+        e 240 90 53 00
+        e 0 90 4f 00
+        e 360 90 53 46
+        e 0 90 4f 46
+        e 360 90 53 00
+        e 0 90 4f 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 53 46
+        e 0 90 4f 46
+        e 242 90 53 00
+        e 0 90 4f 00
+        e 358 90 53 46
+        e 0 90 4f 46
+        e 362 90 53 00
+        e 0 90 4f 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 51 46
+        e 0 90 4d 46
+        e 240 90 51 00
+        e 0 90 4d 00
+        e 360 90 51 46
+        e 0 90 4d 46
+        e 360 90 51 00
+        e 0 90 4d 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 51 46
+        e 0 90 4d 46
+        e 242 90 51 00
+        e 0 90 4d 00
+        e 358 90 51 46
+        e 0 90 4d 46
+        e 362 90 51 00
+        e 0 90 4d 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 4f 46
+        e 0 90 4c 46
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 1678 90 4c 00
+        e 0 90 43 46
+        e 16 90 4f 00
+        e 1424 90 3b 00
+        e 0 90 3e 00
+        e 0 90 43 00
+        e 240 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 1782 90 4d 46
+        e 1309 90 3e 00
+        e 27 90 3b 00
+        e 0 90 4d 00
+        e 240 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 4c 46
+        e 0 90 48 46
+        e 242 90 4c 00
+        e 0 90 48 00
+        e 358 90 4c 46
+        e 0 90 48 46
+        e 362 90 4c 00
+        e 0 90 48 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 89 90 4e 46
+        e 407 90 4e 00
+        e 224 90 4f 46
+        e 336 90 4f 00
+        e 244 90 51 46
+        e 307 90 51 00
+        e 259 90 51 46
+        e 1225 90 3e 00
+        e 27 90 3b 00
+        e 4 90 51 00
+        e 236 90 3c 46
+        e 0 90 40 46
+        e 478 90 4f 46
+        e 0 90 4c 46
+        e 240 90 4f 00
+        e 0 90 4c 00
+        e 360 90 4f 46
+        e 0 90 4c 46
+        e 360 90 4f 00
+        e 0 90 4c 00
+        e 242 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 478 90 4f 46
+        e 0 90 4c 46
+        e 240 90 4f 00
+        e 0 90 4c 00
+        e 360 90 4f 46
+        e 0 90 4c 46
+        e 360 90 4f 00
+        e 0 90 4c 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 478 90 53 46
+        e 0 90 4f 46
+        e 240 90 53 00
+        e 0 90 4f 00
+        e 360 90 53 46
+        e 0 90 4f 46
+        e 360 90 53 00
+        e 0 90 4f 00
+        e 238 90 3b 46
+        e 2 90 3b 00
+        e 0 90 3e 00
+        e 0 90 3e 46
+        e 478 90 53 46
+        e 0 90 4f 46
+        e 242 90 53 00
+        e 0 90 4f 00
+        e 358 90 53 46
+        e 0 90 4f 46
+        e 362 90 53 00
+        e 0 90 4f 00
+        e 240 90 3b 00
+        e 0 90 3e 00
+        e 0 90 39 46
+        e 2 90 3c 46
+        e 478 90 51 46
+        e 0 90 4d 46
+        e 240 90 51 00
+        e 0 90 4d 00
+        e 360 90 51 46
+        e 0 90 4d 46
+        e 360 90 51 00
+        e 0 90 4d 00
+        e 238 90 39 46
+        e 2 90 39 00
+        e 0 90 3c 00
+        e 0 90 3c 46
+        e 478 90 51 46
+        e 0 90 4d 46
+        e 242 90 51 00
+        e 0 90 4d 00
+        e 358 90 51 46
+        e 0 90 4d 46
+        e 362 90 51 00
+        e 0 90 4d 00
+        e 240 90 39 00
+        e 0 90 3c 00
+        e 0 90 4f 46
+        e 0 90 4c 46
+        e 0 90 3b 46
+        e 2 90 3e 46
+        e 1678 90 4c 00
+        e 0 90 53 46
+        e 16 90 4f 00
+        e 1424 90 3b 00
+        e 0 90 3e 00
+        e 0 90 53 00
+        e 240 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 240 90 3c 00
+        e 0 90 40 00
+        e 2 90 3c 46
+        e 0 90 40 46
+        e 480 90 4c 46
+        e 0 90 48 46
+        e 240 90 4c 00
+        e 0 90 48 00
+        e 360 90 4c 46
+        e 0 90 48 46
+        e 360 90 4c 00
+        e 0 90 48 00
+        e 238 90 3c 00
+        e 0 90 40 00
+        e 0 90 39 46
+        e 0 90 3d 46
+        e 52 90 4c 46
+        e 670 90 4c 00
+        e 0 90 4b 46
+        e 600 90 4b 00
+        e 9 90 49 46
+        e 591 90 39 46
+        e 0 90 3d 46
+        e 0 90 4c 46
+        e 29 90 49 00
+        e 211 90 39 00
+        e 0 90 3d 00
+        e 1200 90 4c 00
+        e 431 90 4c 46
+        e 18 90 3c 46
+        e 6 90 40 46
+        e 25 90 39 00
+        e 0 90 3d 00
+        e 621 90 4c 00
+        e 0 90 4b 46
+        e 600 90 4b 00
+        e 9 90 49 46
+        e 591 90 4f 46
+        e 29 90 49 00
+        e 1291 90 4c 46
+        e 480 90 4f 00
+        e 0 80 4c 00
+        e 120 90 48 46
+        e 1920 80 48 00
+        e 1095 90 40 00
+        e 84 90 3c 00
+        E 0 b0 7b 00 -94922
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {C6BAC93D-EE9C-B04F-8141-EAA70E33A03F}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 133
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+  >
+  <TRACK {248BCEE5-36E6-344B-B0E4-0DCCB1595C01}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 4096 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {248BCEE5-36E6-344B-B0E4-0DCCB1595C01}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 32 567 757 324
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <AU "AUi: DLSMusicDevice (Apple)" "Apple: DLSMusicDevice" "" 1635085685 1684828960 1634758764
+        6QMAAAAAAAAAAAAAAgAAAAEAAAAAAAAAAgAAAAAAAACCBgAAPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHBsaXN0IFBVQkxJ
+        QyAiLS8vQXBwbGUvL0RURCBQTElTVCAxLjAvL0VOIiAiaHR0cDovL3d3dy5hcHBsZS5jb20vRFREcy9Qcm9wZXJ0eUxpc3QtMS4wLmR0ZCI+CjxwbGlzdCB2ZXJzaW9u
+        PSIxLjAiPgo8ZGljdD4KCTxrZXk+QmFuazwva2V5PgoJPGRhdGE+CglBQUFBQUFHb0FBSUFBQXhOWVdOcGJuUnZjMmdnU0VRQUFBQUFBQUFBQUFBQUFBQUFBQURtaHJV
+        SVFrUUFBZi8vLy84UwoJWjNOZmFXNXpkSEoxYldWdWRITXVaR3h6QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUEKCUFBQUFBQUFBQUFB
+        QUFBQUEvLy8vLythR3RRZ0FBQUFBQUFBQUFQLy8vLzhBQUFvZ1kzVUFBQUFBQUFBQUFBQUFBQUFBCglDVkpsYzI5MWNtTmxjd0FBQWdCVkx6cFRlWE4wWlcwNlRHbGlj
+        bUZ5ZVRwRGIyMXdiMjVsYm5Sek9rTnZjbVZCZFdScAoJYnk1amIyMXdiMjVsYm5RNlEyOXVkR1Z1ZEhNNlVtVnpiM1Z5WTJWek9tZHpYMmx1YzNSeWRXMWxiblJ6TG1S
+        c2N3QUEKCURnQW1BQklBWndCekFGOEFhUUJ1QUhNQWRBQnlBSFVBYlFCbEFHNEFkQUJ6QUM0QVpBQnNBSE1BRHdBYUFBd0FUUUJoCglBR01BYVFCdUFIUUFid0J6QUdn
+        QUlBQklBRVFBRWdCVFUzbHpkR1Z0TDB4cFluSmhjbmt2UTI5dGNHOXVaVzUwY3k5RAoJYjNKbFFYVmthVzh1WTI5dGNHOXVaVzUwTDBOdmJuUmxiblJ6TDFKbGMyOTFj
+        bU5sY3k5bmMxOXBibk4wY25WdFpXNTAKCWN5NWtiSE1BQUJNQUFTOEEvLzhBQUE9PQoJPC9kYXRhPgoJPGtleT5jcHUtbG9hZDwva2V5PgoJPHJlYWw+MC4wPC9yZWFs
+        PgoJPGtleT5kYXRhPC9rZXk+Cgk8ZGF0YT4KCUFBQUFBQUFBQUFBQUFBQURBQUFBQUFBQUFBQUFBQUFCQUFBQUFBQUFBQUlBQUFBQQoJPC9kYXRhPgoJPGtleT5kaXNr
+        LXN0cmVhbWluZzwva2V5PgoJPGludGVnZXI+MDwvaW50ZWdlcj4KCTxrZXk+ZWxlbWVudC1uYW1lPC9rZXk+Cgk8ZGljdD4KCQk8a2V5PjI8L2tleT4KCQk8ZGljdD4K
+        CQkJPGtleT4wPC9rZXk+CgkJCTxzdHJpbmc+c3RlcmVvIG1peDwvc3RyaW5nPgoJCQk8a2V5PjE8L2tleT4KCQkJPHN0cmluZz51bnVzZWQ8L3N0cmluZz4KCQk8L2Rp
+        Y3Q+Cgk8L2RpY3Q+Cgk8a2V5PmZpbGUtcmVmZXJlbmNlczwva2V5PgoJPGRpY3Q+CgkJPGtleT5zYi1maWxlLXJlZjwva2V5PgoJCTxzdHJpbmc+L1N5c3RlbS9MaWJy
+        YXJ5L0NvbXBvbmVudHMvQ29yZUF1ZGlvLmNvbXBvbmVudC9Db250ZW50cy9SZXNvdXJjZXMvZ3NfaW5zdHJ1bWVudHMuZGxzPC9zdHJpbmc+Cgk8L2RpY3Q+Cgk8a2V5
+        Pm1hbnVmYWN0dXJlcjwva2V5PgoJPGludGVnZXI+MTYzNDc1ODc2NDwvaW50ZWdlcj4KCTxrZXk+bmFtZTwva2V5PgoJPHN0cmluZz5VbnRpdGxlZDwvc3RyaW5nPgoJ
+        PGtleT5yZW5kZXItcXVhbGl0eTwva2V5PgoJPGludGVnZXI+MTI3PC9pbnRlZ2VyPgoJPGtleT5zdWJ0eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjg0ODI4OTYwPC9pbnRl
+        Z2VyPgoJPGtleT50eXBlPC9rZXk+Cgk8aW50ZWdlcj4xNjM1MDg1Njg1PC9pbnRlZ2VyPgoJPGtleT51c2UtaW50ZXJuYWwtcmV2ZXJiPC9rZXk+Cgk8aW50ZWdlcj4x
+        PC9pbnRlZ2VyPgoJPGtleT52ZXJzaW9uPC9rZXk+Cgk8aW50ZWdlcj4wPC9pbnRlZ2VyPgo8L2RpY3Q+CjwvcGxpc3Q+CgEAAAAAAAAAAAA=
+      >
+      FLOATPOS 0 0 0 0
+      FXID {979809C1-8EF3-F84A-B658-B0412C8CA44A}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 5.51875
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A576B4C6-ED4B-6647-966F-0A7805431444}
+      IID 57
+      NAME 05-MIDI
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      TAKECOLOR 33520260 B
+      GUID {B6515B9F-1E2B-1D46-82E1-302AB473765A}
+      RECPASS 46
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {88B433F4-1643-854D-A0C5-84F174938BE7}
+        E 308 90 60 18
+        E 10288 80 60 00
+        E 0 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {0DA7115F-1025-F941-B090-8015759F5B1E}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 199
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+      TAKE
+      NAME 05-MIDI
+      TAKEVOLPAN 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      TAKECOLOR 24819971 B
+      GUID {7D31BF31-11E9-F844-B517-2F0C213B695E}
+      RECPASS 47
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {401A9008-F608-BD46-BE68-26E7F508AB12}
+        E 0 90 60 18
+        E 49 90 60 00
+        E 10547 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {B129D826-606E-3143-A54E-90BBA1E60776}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 200
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+      TAKE
+      NAME 05-MIDI
+      TAKEVOLPAN 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      TAKECOLOR 22282123 B
+      GUID {2F12312F-C62E-944B-B2F7-BFA64B1D0A83}
+      RECPASS 48
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {1220171A-1010-AD41-92BC-6A8A6073F1F8}
+        E 0 90 60 41
+        E 10596 80 60 00
+        E 0 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {06D55673-E049-5A4C-BB3F-53C40B038BEE}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 201
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+      TAKE
+      NAME 05-MIDI
+      TAKEVOLPAN 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      TAKECOLOR 31562427 B
+      GUID {895A6660-4AF5-6C49-BD3B-637D26C5E442}
+      RECPASS 49
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {65A17E2F-B437-F143-842E-ABD3413841EF}
+        E 0 90 60 41
+        E 1611 90 60 00
+        E 7088 90 60 01
+        E 1172 90 60 00
+        E 340 90 60 17
+        E 385 80 60 00
+        E 0 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {AAEB9232-6B27-1C4C-89D9-CBCB05A75ACC}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 202
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+      TAKE
+      NAME 05-MIDI
+      TAKEVOLPAN 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      TAKECOLOR 27193775 B
+      GUID {6F09AC46-AC61-5646-B099-DB6A7CD4EFEB}
+      RECPASS 50
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {C2986DED-E282-234F-AEF1-BC656132629A}
+        E 0 90 60 17
+        E 10596 80 60 00
+        E 0 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {59784FD3-AE17-C345-AB26-74B3F71DE5F2}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 203
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+      TAKE
+      NAME 05-MIDI
+      TAKEVOLPAN 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      TAKECOLOR 27963610 B
+      GUID {FDE8039D-DA5D-7B4A-AAD4-6125FF849D0F}
+      RECPASS 51
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {2A434C3D-C4A0-DF4D-8EF9-AC430DF59A5B}
+        E 0 90 60 17
+        E 10596 80 60 00
+        E 0 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {7D7F411B-94C1-3B47-AFD7-9DC56E0DD69C}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 204
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+      TAKE SEL
+      NAME 05-MIDI
+      TAKEVOLPAN 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      TAKECOLOR 22771309 B
+      GUID {6D68E47C-5B0C-EE41-AF95-F3B69A1DB1F7}
+      RECPASS 52
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {7AD70195-A895-6C4D-8880-25908088EC4A}
+        E 0 90 60 17
+        E 10974 90 60 00
+        E 4516 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {1293DBD6-1C9D-0C46-B38B-FD54FC466203}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 205
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+    <ITEM
+      POSITION 5.51875
+      SNAPOFFS 0
+      LENGTH 2.54895833333333
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6DE5334B-6024-E549-92CE-59031C00AC9E}
+      IID 58
+      VOLPAN 1
+      TAKE NULL
+      TAKE NULL
+      TAKE NULL
+      TAKE NULL
+      TAKE NULL
+      TAKE SEL
+      NAME 05-MIDI
+      TAKEVOLPAN 0 1 -1
+      SOFFS 5.51875 11.0375
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      TAKECOLOR 22771309 B
+      GUID {26D71410-C50E-A94C-9AA9-2E3FD69E4864}
+      RECPASS 52
+      <SOURCE MIDI
+        HASDATA 1 960 QN
+        CCINTERP 32
+        POOLEDEVTS {70F147A1-F667-7043-A474-4CE3826F852F}
+        E 0 90 60 17
+        E 10974 90 60 00
+        E 4516 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {A61EF65E-EF5B-F043-86C9-B0087D73A661}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 206
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+      >
+    >
+  >
+>

@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://b36uu8l1x2mjp"]
+
+[ext_resource type="Script" uid="uid://djpi40uw6wicy" path="res://Objects/Sprinkler/water_block.gd" id="1_avxg2"]
+[ext_resource type="Texture2D" uid="uid://bi5yyrxqj7ycg" path="res://Objects/Sprinkler/Water.png" id="1_xrmqq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7i4o2"]
+size = Vector2(14, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_avxg2"]
+size = Vector2(14, 14)
+
+[node name="Water_Block" type="StaticBody2D"]
+collision_layer = 128
+collision_mask = 0
+script = ExtResource("1_avxg2")
+
+[node name="Water" type="Sprite2D" parent="."]
+texture = ExtResource("1_xrmqq")
+
+[node name="Destory_Check" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 32
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Destory_Check"]
+shape = SubResource("RectangleShape2D_7i4o2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_avxg2")
+
+[connection signal="body_entered" from="Destory_Check" to="." method="Touched_Wall"]

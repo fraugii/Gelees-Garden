@@ -1,0 +1,526 @@
+[gd_scene load_steps=45 format=4 uid="uid://c2fftuw3ytens"]
+
+[ext_resource type="Texture2D" uid="uid://bunl7lapvp1lx" path="res://Tilemap/Tilemap.png" id="1_m50o4"]
+[ext_resource type="Script" uid="uid://b7extgl7hwixx" path="res://camera_2d.gd" id="1_veew7"]
+[ext_resource type="Script" uid="uid://cg1qnhdw8ob07" path="res://the_room.gd" id="1_wru6e"]
+[ext_resource type="Script" uid="uid://dw6u1d0aqwf10" path="res://bg.gd" id="1_y2ain"]
+[ext_resource type="PackedScene" uid="uid://8q22thcuo7gn" path="res://Player/Gelee.tscn" id="2_urw13"]
+[ext_resource type="Texture2D" uid="uid://lol5b34321nf" path="res://UI/Texture-BG.png" id="2_xmv22"]
+[ext_resource type="PackedScene" uid="uid://bv1n1068cuvx3" path="res://Objects/Pot/Pot.tscn" id="3_dkl8o"]
+[ext_resource type="Texture2D" uid="uid://ct7fhk2oa1ygx" path="res://Tilemap/Ground_Grass.png" id="3_ood0x"]
+[ext_resource type="PackedScene" uid="uid://bxxfnow05y5sn" path="res://Objects/Decaying_Block/decaying_block.tscn" id="5_1fgsd"]
+[ext_resource type="Texture2D" uid="uid://kjmabgv28wqh" path="res://Tilemap/Black-Box.png" id="5_che0d"]
+[ext_resource type="Script" uid="uid://u5l6yni7ygvf" path="res://UI/clock.gd" id="5_qnooh"]
+[ext_resource type="PackedScene" uid="uid://dx50g5krkkhbx" path="res://Objects/Sprinkler/faucet.tscn" id="6_2bhfh"]
+[ext_resource type="PackedScene" uid="uid://cu5tyg5yxb8hb" path="res://Objects/Seed_Packets/Seed_Packet.tscn" id="6_vy03y"]
+[ext_resource type="PackedScene" uid="uid://bydj7478duus1" path="res://Objects/Ladder/ladder.tscn" id="7_dkl8o"]
+[ext_resource type="Texture2D" uid="uid://bjdu4qsaqu0fo" path="res://UI/Clock-Sheet.png" id="8_xixra"]
+[ext_resource type="Texture2D" uid="uid://bwtct4p3hgxxg" path="res://UI/Clock-Control-Sheet.png" id="11_uvt1y"]
+[ext_resource type="PackedScene" uid="uid://sl5vnmtar31g" path="res://Objects/Clock_Pickup/Clock_Pickup.tscn" id="12_y41kj"]
+[ext_resource type="Texture2D" uid="uid://d0fgwp6jgiaxr" path="res://Objects/Seed_Packets/Seed_Packet.png" id="13_y0krv"]
+[ext_resource type="Texture2D" uid="uid://cads4tfanisg2" path="res://Objects/Seed_Packets/Seed-Counter-Sheet.png" id="14_j2ob8"]
+[ext_resource type="PackedScene" uid="uid://1e0oxgnkcmdq" path="res://Objects/Watermelon/Watermelon.tscn" id="15_uvt1y"]
+[ext_resource type="Texture2D" uid="uid://bi5yyrxqj7ycg" path="res://Objects/Sprinkler/Water.png" id="20_37sdv"]
+[ext_resource type="Texture2D" uid="uid://nktaul487suf" path="res://Tilemap/Fraugii-Sleep-Sheet.png" id="21_0g542"]
+[ext_resource type="Script" uid="uid://bjgn25lfwsqk" path="res://Secret_Area_Touch.gd" id="22_wru6e"]
+[ext_resource type="Texture2D" uid="uid://bn3f460hm2ago" path="res://UI/Game_Complete.png" id="24_6ycbn"]
+[ext_resource type="Script" uid="uid://w4s5568cf0is" path="res://game_complete.gd" id="25_4ldmk"]
+[ext_resource type="Script" uid="uid://b3lb01ycydl2p" path="res://Fade-Out.gd" id="25_qff5a"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_urw13"]
+texture = ExtResource("1_m50o4")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y41kj"]
+texture = ExtResource("3_ood0x")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y0krv"]
+texture = ExtResource("5_che0d")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_xsev1"]
+physics_layer_0/collision_layer = 37
+physics_layer_0/collision_mask = 0
+sources/0 = SubResource("TileSetAtlasSource_urw13")
+sources/1 = SubResource("TileSetAtlasSource_y41kj")
+sources/2 = SubResource("TileSetAtlasSource_y0krv")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_dkl8o"]
+scenes/1/scene = ExtResource("6_vy03y")
+scenes/2/scene = ExtResource("3_dkl8o")
+scenes/3/scene = ExtResource("5_1fgsd")
+scenes/4/scene = ExtResource("6_2bhfh")
+
+[sub_resource type="TileSet" id="TileSet_y2ain"]
+sources/0 = SubResource("TileSetScenesCollectionSource_dkl8o")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xmv22"]
+atlas = ExtResource("8_xixra")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvt1y"]
+atlas = ExtResource("8_xixra")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_che0d"]
+atlas = ExtResource("11_uvt1y")
+region = Rect2(16, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0krv"]
+resource_local_to_scene = true
+atlas = ExtResource("11_uvt1y")
+region = Rect2(0, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_veew7"]
+atlas = ExtResource("14_j2ob8")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ycbn"]
+atlas = ExtResource("21_0g542")
+region = Rect2(0, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qff5a"]
+atlas = ExtResource("21_0g542")
+region = Rect2(320, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ldmk"]
+atlas = ExtResource("21_0g542")
+region = Rect2(640, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k38p0"]
+atlas = ExtResource("21_0g542")
+region = Rect2(960, 0, 320, 320)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qaeco"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ycbn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qff5a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ldmk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k38p0")
+}],
+"loop": true,
+"name": &"Sleepy",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jc4j1"]
+size = Vector2(84, 80)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4ldmk"]
+line_spacing = 0.0
+font_size = 10
+font_color = Color(0, 1, 0.46666667, 1)
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_wru6e")
+metadata/_edit_lock_ = true
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(2, 2)
+script = ExtResource("1_veew7")
+
+[node name="BlackBox" type="ColorRect" parent="."]
+offset_left = -312.0
+offset_top = -208.0
+offset_right = 328.0
+offset_bottom = 177.0
+color = Color(0, 0, 0, 1)
+
+[node name="BG" type="ColorRect" parent="BlackBox"]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 48.0
+offset_right = 472.0
+offset_bottom = 368.0
+color = Color(0.4390491, 0.43904912, 0.43904912, 1)
+script = ExtResource("1_y2ain")
+
+[node name="BG" type="ColorRect" parent="BlackBox/BG"]
+layout_mode = 0
+offset_left = -80.0
+offset_top = 144.0
+offset_bottom = 192.0
+color = Color(0.4390491, 0.43904912, 0.43904912, 1)
+
+[node name="TextureBg" type="Sprite2D" parent="BlackBox"]
+visible = false
+position = Vector2(313, 207)
+texture = ExtResource("2_xmv22")
+
+[node name="Black" type="ColorRect" parent="BlackBox"]
+layout_mode = 0
+offset_left = 488.0
+offset_top = -88.0
+offset_right = 1272.0
+offset_bottom = 528.0
+color = Color(0, 0, 0, 1)
+
+[node name="World" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAD2//f/AAAAAAAAAAD2//j/AAAAAAAAAAD2//n/AAAAAAAAAAD2//r/AAAAAAAAAAD2//v/AAAAAAAAAAD2//z/AAAAAAAAAAD2//3/AAAAAAAAAAD2//7/AAAAAAAAAAD2////AAAAAAAAAAD2/wEAAAAAAAAAAAD2/wIAAAAAAAAAAAD2/wMAAAAAAAAAAAD2/wQAAAAAAAAAAAD2/wUAAAAAAAAAAAD2/wYAAAAAAAAAAAD2/wcAAAAAAAAAAAD2/wgAAAAAAAAAAAD2/wkAAAAAAAAAAAD3/wkAAAAAAAAAAAD4/wkAAAAAAAAAAAD7/wkAAAAAAAAAAAD8/wkAAAAAAAAAAAD9/wkAAAAAAAAAAAD+/wkAAAAAAAAAAAD//wkAAAAAAAAAAAAAAAkAAAAAAAAAAAABAAkAAAAAAAAAAAACAAkAAAAAAAAAAAADAAkAAAAAAAAAAAAEAAkAAAAAAAAAAAAFAAkAAAAAAAAAAAAGAAkAAAAAAAAAAAAHAAkAAAAAAAAAAAAIAAkAAAAAAAAAAAAJAAkAAAAAAAAAAAAJAAgAAAAAAAAAAAAJAAcAAAAAAAAAAAAJAAYAAAAAAAAAAAAJAAUAAAAAAAAAAAAJAAQAAAAAAAAAAAAJAAMAAAAAAAAAAAAJAAIAAAAAAAAAAAAJAAEAAAAAAAAAAAAJAAAAAAAAAAAAAAAJAP//AAAAAAAAAAAJAP7/AAAAAAAAAAAJAP3/AAAAAAAAAAAJAPz/AAAAAAAAAAAJAPv/AAAAAAAAAAAJAPr/AAAAAAAAAAAJAPn/AAAAAAAAAAAJAPj/AAAAAAAAAAAJAPf/AAAAAAAAAAAJAPb/AAAAAAAAAAAIAPb/AAAAAAAAAAAHAPb/AAAAAAAAAAAGAPb/AAAAAAAAAAAFAPb/AAAAAAAAAAAEAPb/AAAAAAAAAAADAPb/AAAAAAAAAAACAPb/AAAAAAAAAAABAPb/AAAAAAAAAAAAAPb/AAAAAAAAAAD+//b/AAAAAAAAAAD9//b/AAAAAAAAAAD8//b/AAAAAAAAAAD7//b/AAAAAAAAAAD6/wkAAAAAAAAAAAD5/wkAAAAAAAAAAAD7/wYAAAAAAAAAAAD8/wYAAAAAAAAAAAD6//j/AAAAAAAAAAD7//j/AAAAAAAAAAD8//j/AAAAAAAAAAD9//j/AAAAAAAAAAD+//j/AAAAAAAAAAD6/wYAAAAAAAAAAAD4/wMAAAAAAAAAAAD3/wMAAAAAAAAAAAD7////AAAAAAAAAAADAP//AAAAAAAAAAAEAP//AAAAAAAAAAAFAP//AAAAAAAAAAAGAP//AAAAAAAAAAAHAP//AAAAAAAAAAAIAP//AAAAAAAAAAD3////AAAAAAAAAAD3/wEAAAAAAAAAAAD3/wIAAAAAAAAAAAD4////AAAAAAAAAAD5////AAAAAAAAAAD5/wEAAAAAAAAAAAD6/wEAAAAAAAAAAAD7/wEAAAAAAAAAAAD7/wAAAAAAAAAAAAACAPr/AAAAAAAAAAADAPn/AAAAAAAAAAD9//r/AAAAAAAAAAD8//n/AAAAAAAAAAD9//n/AAAAAAAAAAD+//n/AAAAAAAAAAD+//r/AAAAAAAAAAACAPv/AAAAAAAAAAACAPz/AAAAAAAAAAABAPz/AAAAAAAAAAADAPv/AAAAAAAAAAADAPr/AAAAAAAAAAAEAPr/AAAAAAAAAAAEAPn/AAAAAAAAAAAFAPn/AAAAAAAAAAAAAAQAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAIAAAAAAAAAAAACAPn/AAAAAAAAAAABAAIAAAAAAAAAAAADAAIAAAAAAAAAAAAEAAIAAAAAAAAAAAACAAYAAAAAAAAAAAABAAYAAAAAAAAAAAADAAYAAAAAAAAAAAD+//v/AAAAAAAAAAAFAPr/AAAAAAAAAAAGAPr/AAAAAAAAAAAHAPr/AAAAAAAAAAAIAPr/AAAAAAAAAAD2//b/AAAAAAAAAAD6//b/AAAAAAAAAAD3//b/AAAAAAAAAAD5//b/AAAAAAAAAAD3//r/AAAAAAAAAAD4//r/AAAAAAAAAAD5//r/AAAAAAAAAAAGAPn/AAAAAAAAAAAIAPj/AAAAAAAAAAAIAPn/AAAAAAAAAAAHAPn/AAAAAAAAAAD6//r/AAAAAAAAAAD6//n/AAAAAAAAAAD+//X/AAAAAAAAAAD+//T/AAAAAAAAAAD+//P/AAAAAAAAAAAAAPX/AAAAAAAAAAAAAPT/AAAAAAAAAAAAAPP/AAAAAAAAAAD3//X/AAAAAAAAAAD3//T/AAAAAAAAAAD3//P/AAAAAAAAAAD5//X/AAAAAAAAAAD5//T/AAAAAAAAAAD5//P/AAAAAAAAAAACAPj/AAAAAAAAAAADAPj/AAAAAAAAAAAEAPj/AAAAAAAAAAAFAPj/AAAAAAAAAAAGAPj/AAAAAAAAAAAHAPj/AAAAAAAAAAD4//T/AgAAAAAAAAD///T/AgAAAAAAAAD///P/AgAAAAAAAAD4//P/AgAAAAAAAADw/wEAAAAAAAAAAADw/wAAAAAAAAAAAADw////AAAAAAAAAADw//7/AAAAAAAAAADx//7/AAAAAAAAAADy//7/AAAAAAAAAADz//7/AAAAAAAAAAD0//7/AAAAAAAAAAD1//7/AAAAAAAAAADw/wIAAAAAAAAAAADx/wIAAAAAAAAAAADy/wIAAAAAAAAAAADz/wIAAAAAAAAAAAD0/wIAAAAAAAAAAAD1/wIAAAAAAAAAAADx/wEAAAAAAAAAAADy/wEAAAAAAAAAAAABAAQAAAAAAAAAAAACAAQAAAAAAAAAAAADAAQAAAAAAAAAAAD3/wgAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_xsev1")
+
+[node name="Scenes" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAD4////AAAAAAAAAgD8/wkAAAAAAAAAAgAAAAIAAAAAAAAAAgABAPz/AAAAAAAAAgACAAYAAAAAAAAAAgD9/wAAAAAAAAAAAQD3/wcAAAAAAAAAAQA=")
+tile_set = SubResource("TileSet_y2ain")
+
+[node name="Clock" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-200, 128)
+texture = SubResource("AtlasTexture_xmv22")
+script = ExtResource("5_qnooh")
+
+[node name="Clock_Hand" type="Sprite2D" parent="Clock"]
+texture = SubResource("AtlasTexture_uvt1y")
+
+[node name="Back_UI" type="Sprite2D" parent="Clock"]
+visible = false
+position = Vector2(20, -60)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_che0d")
+
+[node name="Forward_UI" type="Sprite2D" parent="Clock"]
+visible = false
+position = Vector2(-20, -60)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_y0krv")
+
+[node name="Seeds_Indicator" type="Sprite2D" parent="Clock"]
+position = Vector2(392.00003, 16)
+scale = Vector2(3, 3)
+texture = ExtResource("13_y0krv")
+
+[node name="SeedCounterSheet" type="Sprite2D" parent="Clock"]
+position = Vector2(424, 16)
+texture = SubResource("AtlasTexture_veew7")
+
+[node name="Clock_Pickups" type="Node2D" parent="."]
+
+[node name="Clock_Up" parent="Clock_Pickups" instance=ExtResource("12_y41kj")]
+position = Vector2(-72, 136)
+
+[node name="Clock_Down" parent="Clock_Pickups" instance=ExtResource("12_y41kj")]
+position = Vector2(120, 56)
+clock_direction = "Down"
+
+[node name="Decaying_Blocks" type="Node2D" parent="."]
+
+[node name="Decaying_Block4" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-88, 56)
+valid_times = Array[int]([5, 6, 7, 8, 9, 10, 11])
+
+[node name="Decaying_Block2" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-72, 88)
+valid_times = Array[int]([3, 4, 5, 6, 7, 8])
+
+[node name="Decaying_Block3" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-72, 56)
+valid_times = Array[int]([5, 6, 7, 8, 9, 10, 11])
+
+[node name="Decaying_Block" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(104, 104)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Decaying_Block5" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-72, 72)
+valid_times = Array[int]([4, 5, 6, 7, 8])
+
+[node name="Decaying_Block6" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-56, 56)
+valid_times = Array[int]([5, 6, 7, 8])
+
+[node name="Decaying_Block7" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-104, 56)
+valid_times = Array[int]([6, 7, 8, 9, 10, 11])
+
+[node name="Decaying_Block15" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(104, 72)
+valid_times = Array[int]([11])
+
+[node name="Decaying_Block16" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(120, 72)
+valid_times = Array[int]([10, 11])
+
+[node name="Decaying_Block17" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(136, 72)
+valid_times = Array[int]([9, 10, 11])
+
+[node name="Decaying_Block18" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(104, 56)
+valid_times = Array[int]([11])
+
+[node name="Decaying_Block9" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(136, 24)
+valid_times = Array[int]([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+
+[node name="Decaying_Block10" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(104, 40)
+valid_times = Array[int]([11])
+
+[node name="Decaying_Block11" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(120, 24)
+valid_times = Array[int]([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+
+[node name="Decaying_Block12" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(136, 8)
+valid_times = Array[int]([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+
+[node name="Decaying_Block19" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(120, 8)
+valid_times = Array[int]([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+
+[node name="Decaying_Block20" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(104, 8)
+valid_times = Array[int]([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+
+[node name="Decaying_Block21" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(104, 24)
+valid_times = Array[int]([11])
+
+[node name="Decaying_Block22" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-120, 88)
+valid_times = Array[int]([0])
+
+[node name="Decaying_Block24" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-136, -24)
+valid_times = Array[int]([5, 6, 7, 8])
+
+[node name="Decaying_Block25" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-136, -40)
+valid_times = Array[int]([6, 7, 8])
+
+[node name="Decaying_Block26" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-136, -56)
+valid_times = Array[int]([7, 8, 9, 10, 11])
+
+[node name="Decaying_Block29" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-56, 136)
+valid_times = Array[int]([0])
+
+[node name="Decaying_Block28" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(136, 40)
+valid_times = Array[int]([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+
+[node name="Decaying_Block27" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(24, -72)
+valid_times = Array[int]([7, 8, 9, 10, 11])
+
+[node name="Decaying_Block32" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(24, -88)
+valid_times = Array[int]([7, 8, 9, 10, 11])
+
+[node name="Decaying_Block33" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(24, -104)
+valid_times = Array[int]([7, 8, 9, 10, 11])
+
+[node name="Decaying_Block34" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(24, -120)
+valid_times = Array[int]([7, 8, 9, 10, 11])
+
+[node name="Decaying_Block35" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(120, 104)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Decaying_Block36" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(136, 104)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Decaying_Block37" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(104, 120)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Decaying_Block38" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(104, 136)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Decaying_Block39" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(136, 136)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Decaying_Block40" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(120, 120)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Decaying_Block41" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(120, 136)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Decaying_Block42" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(136, 120)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Decaying_Block13" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-136, 104)
+valid_times = Array[int]([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11])
+
+[node name="Decaying_Block14" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-120, 104)
+valid_times = Array[int]([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11])
+
+[node name="Decaying_Block31" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-56, 120)
+valid_times = Array[int]([0])
+
+[node name="Decaying_Block23" parent="Decaying_Blocks" instance=ExtResource("5_1fgsd")]
+position = Vector2(-120, 72)
+valid_times = Array[int]([0])
+
+[node name="Ladders" type="Node2D" parent="."]
+
+[node name="Ladder" parent="Ladders" instance=ExtResource("7_dkl8o")]
+position = Vector2(88, 136)
+height = 9
+
+[node name="Ladder2" parent="Ladders" instance=ExtResource("7_dkl8o")]
+position = Vector2(-120, 40)
+height = 3
+
+[node name="Ladder3" parent="Ladders" instance=ExtResource("7_dkl8o")]
+position = Vector2(-88, 8)
+height = 3
+
+[node name="Faucets" type="Node2D" parent="."]
+
+[node name="Faucet" parent="Faucets" instance=ExtResource("6_2bhfh")]
+position = Vector2(136, 88)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Faucet2" parent="Faucets" instance=ExtResource("6_2bhfh")]
+position = Vector2(136, 136)
+valid_times = Array[int]([5, 6, 7, 8, 9, 10, 11])
+
+[node name="Faucet3" parent="Faucets" instance=ExtResource("6_2bhfh")]
+position = Vector2(-136, -24)
+valid_times = Array[int]([0, 1, 2, 3, 4])
+
+[node name="Faucet4" parent="Faucets" instance=ExtResource("6_2bhfh")]
+position = Vector2(-136, -40)
+valid_times = Array[int]([5])
+
+[node name="Faucet5" parent="Faucets" instance=ExtResource("6_2bhfh")]
+position = Vector2(-136, -56)
+valid_times = Array[int]([6])
+
+[node name="Faucet6" parent="Faucets" instance=ExtResource("6_2bhfh")]
+position = Vector2(-136, -72)
+valid_times = Array[int]([7, 8, 9, 10, 11])
+
+[node name="Faucet7" parent="Faucets" instance=ExtResource("6_2bhfh")]
+position = Vector2(136, -136)
+valid_times = Array[int]([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11])
+
+[node name="Gelee" parent="." instance=ExtResource("2_urw13")]
+z_index = 10
+position = Vector2(-8, -328)
+
+[node name="Jerry!" parent="." instance=ExtResource("3_dkl8o")]
+position = Vector2(136, -8)
+state = "Seed"
+time_planted = 7
+planted = true
+
+[node name="WaterMelon" parent="." instance=ExtResource("15_uvt1y")]
+position = Vector2(-120, -104)
+
+[node name="Secret-Area" type="Node2D" parent="."]
+
+[node name="Water" type="Sprite2D" parent="Secret-Area"]
+visible = false
+z_index = 100
+position = Vector2(-200, 24.5)
+scale = Vector2(5, 0.9375001)
+texture = ExtResource("20_37sdv")
+
+[node name="Grass1" type="Sprite2D" parent="Secret-Area"]
+position = Vector2(-152, 8)
+texture = ExtResource("1_m50o4")
+
+[node name="Grass1" type="Sprite2D" parent="Secret-Area/Grass1"]
+position = Vector2(16, 0)
+texture = ExtResource("1_m50o4")
+
+[node name="Fraugii" type="AnimatedSprite2D" parent="Secret-Area"]
+position = Vector2(-225.00002, 8)
+scale = Vector2(0.075, 0.075)
+sprite_frames = SubResource("SpriteFrames_qaeco")
+animation = &"Sleepy"
+autoplay = "Sleepy"
+frame_progress = 0.3997391
+
+[node name="Ladder2" parent="Secret-Area" instance=ExtResource("7_dkl8o")]
+z_as_relative = false
+position = Vector2(-168, 24)
+height = 2
+
+[node name="TextureRect" type="ColorRect" parent="Secret-Area"]
+z_index = 1000
+offset_left = -256.0
+offset_top = -32.0
+offset_right = -160.0
+offset_bottom = 48.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("22_wru6e")
+
+[node name="Area2D" type="Area2D" parent="Secret-Area/TextureRect"]
+position = Vector2(256, 32)
+collision_layer = 0
+collision_mask = 256
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Secret-Area/TextureRect/Area2D"]
+visible = false
+position = Vector2(-214, 8)
+shape = SubResource("RectangleShape2D_jc4j1")
+
+[node name="GameComplete" type="Sprite2D" parent="."]
+position = Vector2(512, 0)
+texture = ExtResource("24_6ycbn")
+script = ExtResource("25_4ldmk")
+
+[node name="ColorRect" type="ColorRect" parent="GameComplete"]
+offset_left = -80.0
+offset_top = -80.0
+offset_right = 80.0
+offset_bottom = 80.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="GameComplete"]
+offset_left = 88.0
+offset_top = -80.0
+offset_right = 229.0
+offset_bottom = 80.0
+text = "Gelee's Garden
+A Game by Fraugii
+Created in 8 days for 
+MFG Gamblers Jam 2026
+
+Made with Godot, 
+Aseprite, and Reaper
+
+Good luck to any other 
+Jammers!"
+label_settings = SubResource("LabelSettings_4ldmk")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+z_index = 4096
+offset_left = -160.0
+offset_top = -160.0
+offset_right = -48.0
+offset_bottom = -48.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("25_qff5a")
+
+[connection signal="body_entered" from="Scenes/Seed_Packet" to="Scenes/Seed_Packet" method="Touched_Player"]
+[connection signal="body_entered" from="Scenes/@Area2D@21246" to="Scenes/@Area2D@21246" method="Touched_Player"]
+[connection signal="body_entered" from="Secret-Area/TextureRect/Area2D" to="Secret-Area/TextureRect" method="player_entered"]
+[connection signal="body_exited" from="Secret-Area/TextureRect/Area2D" to="Secret-Area/TextureRect" method="_on_area_2d_body_exited"]

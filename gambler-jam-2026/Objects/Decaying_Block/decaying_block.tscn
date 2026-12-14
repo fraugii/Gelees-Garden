@@ -1,0 +1,111 @@
+[gd_scene load_steps=15 format=3 uid="uid://bxxfnow05y5sn"]
+
+[ext_resource type="Script" uid="uid://dokjpqbpmt8c0" path="res://Objects/Decaying_Block/decaying_block.gd" id="1_nk2ts"]
+[ext_resource type="Texture2D" uid="uid://mtkfhbklap7c" path="res://Objects/Decaying_Block/Decaying_Block_Sheet.png" id="2_5tydu"]
+[ext_resource type="Texture2D" uid="uid://bunl7lapvp1lx" path="res://Tilemap/Tilemap.png" id="2_mkbd2"]
+[ext_resource type="Texture2D" uid="uid://dakiyuy8p2dwv" path="res://Objects/Time_Outlines-Sheet.png" id="4_5tydu"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wjbil"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v5gou"]
+size = Vector2(16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mkbd2"]
+atlas = ExtResource("2_5tydu")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5tydu"]
+atlas = ExtResource("2_5tydu")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p8aml"]
+atlas = ExtResource("2_5tydu")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bbo01"]
+atlas = ExtResource("2_mkbd2")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_em667"]
+atlas = ExtResource("4_5tydu")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qtr4u"]
+atlas = ExtResource("4_5tydu")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_em667"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mkbd2")
+}],
+"loop": true,
+"name": &"1-Away",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5tydu")
+}],
+"loop": true,
+"name": &"2-Away",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p8aml")
+}],
+"loop": true,
+"name": &"3-Away",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bbo01")
+}],
+"loop": true,
+"name": &"Full",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_em667")
+}],
+"loop": true,
+"name": &"Outline_Blue",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qtr4u")
+}],
+"loop": true,
+"name": &"Outline_Red",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mkbd2"]
+size = Vector2(16, 16)
+
+[node name="Decaying_Block" type="StaticBody2D"]
+material = SubResource("ShaderMaterial_wjbil")
+collision_layer = 37
+collision_mask = 0
+script = ExtResource("1_nk2ts")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+shape = SubResource("RectangleShape2D_v5gou")
+
+[node name="Block" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_em667")
+animation = &"Outline_Red"
+
+[node name="Time_Prevention_Area" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 256
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Time_Prevention_Area"]
+visible = false
+shape = SubResource("RectangleShape2D_mkbd2")

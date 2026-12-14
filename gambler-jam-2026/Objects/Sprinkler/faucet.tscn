@@ -1,0 +1,117 @@
+[gd_scene load_steps=14 format=3 uid="uid://dx50g5krkkhbx"]
+
+[ext_resource type="Script" uid="uid://debeqg00atak8" path="res://Objects/Sprinkler/faucet.gd" id="1_75xak"]
+[ext_resource type="Texture2D" uid="uid://bpcydjjfyed6x" path="res://Objects/Sprinkler/Sprinkler.png" id="1_374vg"]
+[ext_resource type="Texture2D" uid="uid://dakiyuy8p2dwv" path="res://Objects/Time_Outlines-Sheet.png" id="3_fr3fl"]
+[ext_resource type="PackedScene" uid="uid://2qpjqikkx2o7" path="res://UI/z_indicator.tscn" id="4_80dqp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_75xak"]
+atlas = ExtResource("1_374vg")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fr3fl"]
+atlas = ExtResource("1_374vg")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_80dqp"]
+atlas = ExtResource("3_fr3fl")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sls3j"]
+atlas = ExtResource("3_fr3fl")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ymotw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_75xak")
+}],
+"loop": true,
+"name": &"Off",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fr3fl")
+}],
+"loop": true,
+"name": &"On",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_80dqp")
+}],
+"loop": true,
+"name": &"Outline_Blue",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sls3j")
+}],
+"loop": true,
+"name": &"Outline_Red",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_75xak"]
+size = Vector2(2, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fr3fl"]
+size = Vector2(2, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_80dqp"]
+size = Vector2(14, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sls3j"]
+size = Vector2(14, 14)
+
+[node name="Faucet" type="StaticBody2D"]
+collision_layer = 5
+collision_mask = 0
+script = ExtResource("1_75xak")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ymotw")
+animation = &"Outline_Red"
+
+[node name="Left" type="Area2D" parent="."]
+visible = false
+collision_layer = 0
+collision_mask = 64
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Left"]
+position = Vector2(-9, 1)
+shape = SubResource("RectangleShape2D_75xak")
+
+[node name="Right" type="Area2D" parent="."]
+visible = false
+collision_layer = 0
+collision_mask = 64
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Right"]
+position = Vector2(9, 1)
+shape = SubResource("RectangleShape2D_fr3fl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_80dqp")
+
+[node name="Time_Prevention_Area" type="Area2D" parent="."]
+visible = false
+collision_layer = 0
+collision_mask = 256
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Time_Prevention_Area"]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_sls3j")
+
+[node name="ZIndicator" parent="." instance=ExtResource("4_80dqp")]
+
+[connection signal="body_entered" from="Left" to="." method="Touching_Player_Left"]
+[connection signal="body_exited" from="Left" to="." method="Not_Touching_Player_Left"]
+[connection signal="body_entered" from="Right" to="." method="Touching_Player_Right"]
+[connection signal="body_exited" from="Right" to="." method="Not_Touching_Player_Right"]
